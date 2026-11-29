@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursos | Gambito Maestro</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>♞</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/efectos.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-ajedrez sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">♞ Gambito Maestro</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active" href="catalogo.html">Cursos</a></li>
+          <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" style="min-height: 36vh;">
+    <div class="container">
+      <h1>Nuestros cursos</h1>
+      <hr class="linea">
+      <p class="lead mb-0">Entrena con estrategia, calcula con precisión y aprende cada fase del juego a tu propio ritmo.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="container">
+
+      <!-- Filtros -->
+      <div class="text-center mb-4">
+        <button class="btn btn-filtro active m-1" data-filtro="todos">Todos</button>
+        <button class="btn btn-filtro m-1" data-filtro="apertura">Aperturas</button>
+        <button class="btn btn-filtro m-1" data-filtro="medio">Medio juego</button>
+        <button class="btn btn-filtro m-1" data-filtro="final">Finales</button>
+        <button class="btn btn-filtro m-1" data-filtro="tactica">Táctica</button>
+        <button class="btn btn-filtro m-1" data-filtro="otros">Otros</button>
+      </div>
+
+      <div class="row g-4" id="contenedorCursos">
+
+        <!-- ================= APERTURAS (6) ================= -->
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="apertura">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img1.jfif" class="card-img-top" alt="Apertura Española">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Aperturas</span>
+              <h3 class="card-title h5">Apertura Española</h3>
+              <p class="card-text">Domina el Ruy López, una de las aperturas más sólidas y ricas en ideas.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Apertura Española (Ruy López)"
+                data-texto="Planes clásicos y modernos tras 1.e4 e5 2.Cf3 Cc6 3.Ab5, control central y ruptura d4."
+                data-nivel="Intermedio" data-duracion="6 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="apertura">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img2.jfif" class="card-img-top" alt="Defensa Siciliana">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Aperturas</span>
+              <h3 class="card-title h5">Defensa Siciliana</h3>
+              <p class="card-text">La respuesta más combativa contra 1.e4. Juega por la victoria con negras.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Defensa Siciliana"
+                data-texto="Najdorf, Dragón y variantes cerradas: contraataque en el flanco de dama y lucha dinámica."
+                data-nivel="Avanzado" data-duracion="8 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="apertura">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img3.jfif" class="card-img-top" alt="Gambito de Dama">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Aperturas</span>
+              <h3 class="card-title h5">Gambito de Dama</h3>
+              <p class="card-text">Presión central inmediata con 1.d4 d5 2.c4 y planes estratégicos profundos.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Gambito de Dama"
+                data-texto="Gambito aceptado, rehusado y Defensa Eslava: estructuras de peones y presión central."
+                data-nivel="Todos los niveles" data-duracion="6 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="apertura">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img4.jfif" class="card-img-top" alt="Defensa Caro-Kann">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Aperturas</span>
+              <h3 class="card-title h5">Defensa Caro-Kann</h3>
+              <p class="card-text">Solidez con negras frente a 1.e4 preparando el golpe central ...d5.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Defensa Caro-Kann"
+                data-texto="Variante del avance, clásica y del cambio con estructura firme para el medio juego."
+                data-nivel="Principiante - Intermedio" data-duracion="5 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="apertura">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img5.jfif" class="card-img-top" alt="Apertura Italiana">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Aperturas</span>
+              <h3 class="card-title h5">Apertura Italiana</h3>
+              <p class="card-text">Desarrollo rápido sobre f7, control del centro y transiciones al Giuoco Piano.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Apertura Italiana"
+                data-texto="Ideas con c3 y d4, Gambito Evans y coordinación rápida de piezas menores."
+                data-nivel="Principiante - Intermedio" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="apertura">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img6.jfif" class="card-img-top" alt="Defensa Francesa">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Aperturas</span>
+              <h3 class="card-title h5">Defensa Francesa</h3>
+              <p class="card-text">Cadenas de peones cerradas y contragolpe directo sobre el centro blanco.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Defensa Francesa"
+                data-texto="Rupturas ...c5 y ...f6, activación del alfil claro y planes de contraataque."
+                data-nivel="Intermedio" data-duracion="6 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- ================= MEDIO JUEGO (6) ================= -->
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="medio">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img21.jfif" class="card-img-top" alt="Estructura de peones">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Medio juego</span>
+              <h3 class="card-title h5">Estructura de peones</h3>
+              <p class="card-text">Peones aislados, doblados, retrasados y pasados: cómo leerlos y usarlos.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Estructura de peones"
+                data-texto="Cómo explotar debilidades estructurales y coordinar piezas según la cadena de peones."
+                data-nivel="Intermedio" data-duracion="5 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="medio">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img22.jfif" class="card-img-top" alt="Estrategia para principiantes">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Medio juego</span>
+              <h3 class="card-title h5">Estrategia para principiantes</h3>
+              <p class="card-text">Control del centro, desarrollo rápido y seguridad del rey desde cero.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Estrategia para principiantes"
+                data-texto="Principios esenciales para construir planes simples y evitar errores básicos."
+                data-nivel="Principiante" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="medio">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img23.jfif" class="card-img-top" alt="Casillas fuertes y puestos avanzados">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Medio juego</span>
+              <h3 class="card-title h5">Casillas fuertes y puestos avanzados</h3>
+              <p class="card-text">Instala caballos y piezas menores en casillas protegidas difíciles de desalojar.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Casillas fuertes y puestos avanzados"
+                data-texto="Cómo crear y ocupar casillas fuertes en columnas abiertas o semiabiertas."
+                data-nivel="Intermedio" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="medio">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img24.jfif" class="card-img-top" alt="Ataque al enroque">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Medio juego</span>
+              <h3 class="card-title h5">Ataque al enroque</h3>
+              <p class="card-text">Coordina torres, damas y alfiles para abrir líneas hacia el rey rival.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Ataque al enroque"
+                data-texto="Rupturas de peones, sacrificios posicionales y remate sobre el flanco de rey."
+                data-nivel="Intermedio - Avanzado" data-duracion="6 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="medio">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img25.jfif" class="card-img-top" alt="Profilaxis y prevención">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Medio juego</span>
+              <h3 class="card-title h5">Profilaxis y prevención</h3>
+              <p class="card-text">Aprende a detectar los planes del rival antes de ejecutar los tuyos.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Profilaxis y prevención"
+                data-texto="Cómo neutralizar contrajuegos y mantener el control posicional de la partida."
+                data-nivel="Intermedio - Avanzado" data-duracion="5 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="medio">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img26.jfif" class="card-img-top" alt="Cambio de piezas y transiciones">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Medio juego</span>
+              <h3 class="card-title h5">Cambio de piezas y transiciones</h3>
+              <p class="card-text">Cuándo simplificar hacia un final favorable y cuándo evitar cambios.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Cambio de piezas y transiciones"
+                data-texto="Criterios prácticos para decidir cambios según espacio, iniciativa y material."
+                data-nivel="Intermedio" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- ================= FINALES (6) ================= -->
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="final">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img31.jfif" class="card-img-top" alt="Finales de torre">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Finales</span>
+              <h3 class="card-title h5">Finales de torre</h3>
+              <p class="card-text">Posiciones de Lucena, Philidor y actividad de torres en séptima fila.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Finales de torre"
+                data-texto="Técnica esencial para ganar finales superiores y defender finales inferiores."
+                data-nivel="Intermedio" data-duracion="5 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="final">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img32.jfif" class="card-img-top" alt="Finales de rey y peones">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Finales</span>
+              <h3 class="card-title h5">Finales de rey y peones</h3>
+              <p class="card-text">La oposición, casillas clave, regla del cuadrado y peones pasados.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Finales de rey y peones"
+                data-texto="Cálculo exacto de tiempos y oposición para coronar o tablas."
+                data-nivel="Principiante - Intermedio" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="final">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img33.jfif" class="card-img-top" alt="Finales de alfiles">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Finales</span>
+              <h3 class="card-title h5">Finales de alfiles</h3>
+              <p class="card-text">Alfil bueno vs. alfil malo, diagonales abiertas y zugzwang.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Finales de alfiles"
+                data-texto="Cómo restringir al alfil rival y crear debilidades en ambos flancos."
+                data-nivel="Intermedio" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="final">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img34.jfif" class="card-img-top" alt="Finales de caballos">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Finales</span>
+              <h3 class="card-title h5">Finales de caballos</h3>
+              <p class="card-text">Peones pasados distantes, centralización y cuidado con el tiempo.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Finales de caballos"
+                data-texto="Peculiaridades del salto del caballo y cómo aprovechar peones pasados."
+                data-nivel="Intermedio - Avanzado" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="final">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img35.jfif" class="card-img-top" alt="Finales de dama">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Finales</span>
+              <h3 class="card-title h5">Finales de dama</h3>
+              <p class="card-text">Jaque continuo, centralización de dama y avance coordinado con el rey.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Finales de dama"
+                data-texto="Cómo evitar jaques perpetuos y encontrar mates o coronaciones limpias."
+                data-nivel="Avanzado" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="final">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img36.jfif" class="card-img-top" alt="Mates elementales">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Finales</span>
+              <h3 class="card-title h5">Mates elementales</h3>
+              <p class="card-text">Mate con dama, con dos torres, con una torre y con alfil y caballo.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Mates elementales"
+                data-texto="Patrones precisos para no ahogar al rey rival y rematar con seguridad."
+                data-nivel="Principiante" data-duracion="3 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- ================= TÁCTICA (6) ================= -->
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="tactica">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img41.jfif" class="card-img-top" alt="Clavadas y ataques dobles">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Táctica</span>
+              <h3 class="card-title h5">Clavadas y ataques dobles</h3>
+              <p class="card-text">Inmoviliza piezas clave y ataca dos objetivos en una sola jugada.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Clavadas y ataques dobles"
+                data-texto="Horquillas de caballo, clavadas absolutas y relativas en partidas reales."
+                data-nivel="Todos los niveles" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="tactica">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img42.jfif" class="card-img-top" alt="Ataques a la descubierta">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Táctica</span>
+              <h3 class="card-title h5">Ataques a la descubierta</h3>
+              <p class="card-text">Mueve una pieza para destapar la línea de otra y ganar material.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Ataques a la descubierta"
+                data-texto="Jaque a la descubierta y doble jaque: uno de los recursos más decisivos."
+                data-nivel="Principiante - Intermedio" data-duracion="3 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="tactica">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img43.jfif" class="card-img-top" alt="Atracción y desviación">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Táctica</span>
+              <h3 class="card-title h5">Atracción y desviación</h3>
+              <p class="card-text">Aleja a una pieza defensora de su casilla o obligala a entrar en red de mate.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Atracción y desviación"
+                data-texto="Cómo romper la defensa rival mediante sacrificios tácticos calculados."
+                data-nivel="Intermedio" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="tactica">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img44.jfif" class="card-img-top" alt="Eliminación del defensor">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Táctica</span>
+              <h3 class="card-title h5">Eliminación del defensor</h3>
+              <p class="card-text">Captura o cambia la pieza que sostiene una casilla o amenaza crítica.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Eliminación del defensor"
+                data-texto="Identifica al defensor clave y calcula la secuencia exacta para eliminarlo."
+                data-nivel="Intermedio" data-duracion="4 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="tactica">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img45.jfif" class="card-img-top" alt="Patrones de jaque mate">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Táctica</span>
+              <h3 class="card-title h5">Patrones de jaque mate</h3>
+              <p class="card-text">Mate del pasillo, de Anastasia, de Bodén, árabe y mate de la coz.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Patrones de jaque mate"
+                data-texto="Reconoce redes de mate clásicas y prepáralas en pocas jugadas."
+                data-nivel="Todos los niveles" data-duracion="5 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 item-card" data-categoria="tactica">
+          <article class="card card-ajedrez h-100">
+            <img src="img/img46.jfif" class="card-img-top" alt="Cálculo y combinaciones">
+            <div class="card-body d-flex flex-column">
+              <span class="badge mb-2 align-self-start">Táctica</span>
+              <h3 class="card-title h5">Cálculo y combinaciones</h3>
+              <p class="card-text">Entrena jugadas forzosas, jaques, capturas y amenazas en secuencia.</p>
+              <button class="btn btn-dorado mt-auto" data-bs-toggle="modal" data-bs-target="#modalDetalle"
+                data-titulo="Cálculo y combinaciones"
+                data-texto="Método ordenado para calcular líneas profundas sin omitir respuestas del rival."
+                data-nivel="Avanzado" data-duracion="6 semanas">Ver detalles</button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+
+      <!-- SECCIÓN "OTROS": EL USUARIO PUEDE COLOCAR SU PROPIO CURSO -->
+      <div class="caja-pedir-curso mt-5" id="seccionOtros">
+        <div class="row align-items-start g-4">
+          <div class="col-12 col-lg-5">
+            <span class="badge bg-info text-dark mb-2">Otros • Curso personalizado</span>
+            <h2 class="mb-2">Coloca el curso que quieres aprender</h2>
+            <p class="mb-0">¿Buscas una apertura, trampa, final o tema específico que no está arriba? Escríbelo y agrégalo aquí mismo a la sección de cursos.</p>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div id="alertaOtroCurso"></div>
+            <form id="formOtroCurso" class="row g-3" novalidate>
+              <div class="col-12 col-md-6">
+                <label for="tituloOtroCurso" class="form-label fw-semibold">Nombre del curso o tema</label>
+                <input type="text" class="form-control" id="tituloOtroCurso" placeholder="Ej. Defensa India de Rey, Gambito Evans...">
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="nivelOtroCurso" class="form-label fw-semibold">Nivel</label>
+                <select class="form-select" id="nivelOtroCurso">
+                  <option value="Principiante">Principiante</option>
+                  <option value="Intermedio" selected>Intermedio</option>
+                  <option value="Avanzado">Avanzado</option>
+                  <option value="Todos los niveles">Todos los niveles</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="descOtroCurso" class="form-label fw-semibold">¿Qué quieres aprender en este curso?</label>
+                <textarea class="form-control" id="descOtroCurso" rows="2" placeholder="Ej. Ideas principales, planes típicos y cómo responder a líneas agresivas."></textarea>
+              </div>
+              <div class="col-12 d-flex flex-wrap gap-2">
+                <button type="submit" class="btn btn-dorado">Agregar a "Otros" ♞</button>
+                <button type="button" id="btnVerOtros" class="btn btn-outline-light">Ver solo "Otros"</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL ÚNICO -->
+  <div class="modal fade" id="modalDetalle" tabindex="-1" aria-labelledby="modalTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h4" id="modalTitulo">Título</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalTexto"></p>
+          <p class="mb-1"><strong>Nivel:</strong> <span id="modalNivel"></span></p>
+          <p class="mb-0"><strong>Duración:</strong> <span id="modalDuracion"></span></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <a href="contacto.html" class="btn btn-dorado">Inscribirme</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container text-center">
+    <p class="mb-1">♞ Gambito Maestro  <span id="anio"></span> — Aprende con el mejor que eres tu</p>
+    <p class="mb-0"><a href="contacto.html">Contáctanos</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/efectos.js"></script>
+</body>
+</html>

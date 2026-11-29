@@ -1,0 +1,177 @@
+/* =====================================================
+   EFECTOS - Gambito Maestro
+   (se carga DESPUÉS de styles.css)
+   ===================================================== */
+main { overflow-x: clip; }
+
+body { animation: paginaEntra .6s ease backwards; transition: background-color .5s ease, color .5s ease; }
+@keyframes paginaEntra { from { opacity: 0; } to { opacity: 1; } }
+body.saliendo { opacity: 0; transition: opacity .35s ease; }
+
+#barraProgreso {
+  position: fixed; top: 0; left: 0; height: 4px; width: 0;
+  background: linear-gradient(90deg, var(--celeste), #ffffff);
+  z-index: 2000; transition: width .1s linear;
+}
+
+.navbar-ajedrez { transition: padding .3s ease, box-shadow .3s ease; }
+.navbar-ajedrez.compacta { padding-top: .2rem; padding-bottom: .2rem; box-shadow: 0 4px 18px rgba(0, 0, 0, .35); }
+.navbar-brand { transition: transform .3s ease; }
+.navbar-brand:hover { transform: scale(1.06); }
+
+@media (min-width: 992px) {
+  .navbar-ajedrez .nav-link { position: relative; }
+  .navbar-ajedrez .nav-link::after {
+    content: ''; position: absolute; left: 50%; bottom: 2px; height: 3px; width: 0;
+    background: var(--celeste); transition: width .3s ease, left .3s ease;
+  }
+  .navbar-ajedrez .nav-link:hover::after,
+  .navbar-ajedrez .nav-link.active::after { width: 70%; left: 15%; }
+}
+
+.hero { position: relative; overflow: hidden; }
+.hero .container { position: relative; z-index: 2; }
+.hero h1 { animation: tituloEntra 1.1s ease both; }
+.hero .linea { animation: lineaCrece 1s .6s ease both; }
+.hero .btn { animation: subir .8s 1.4s backwards; }
+.hero .btn-dorado { animation: subir .8s 1.4s backwards, pulso 2.4s 3s infinite; }
+
+@keyframes tituloEntra {
+  from { opacity: 0; transform: translateY(-30px); letter-spacing: 14px; }
+  to   { opacity: 1; transform: none; letter-spacing: .5px; }
+}
+@keyframes lineaCrece { from { width: 0; } to { width: 200px; } }
+@keyframes subir { from { opacity: 0; transform: translateY(25px); } to { opacity: 1; transform: none; } }
+@keyframes pulso {
+  0%   { box-shadow: 0 0 0 0 rgba(56, 189, 248, .7); }
+  70%  { box-shadow: 0 0 0 16px rgba(56, 189, 248, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+}
+
+.cursor-escribe {
+  display: inline-block; width: 2px; height: 1em; margin-left: 4px;
+  background: var(--celeste); vertical-align: text-bottom; animation: parpadeo .8s steps(1) infinite;
+}
+@keyframes parpadeo { 50% { opacity: 0; } }
+
+.pieza-flota {
+  position: absolute; bottom: -80px; z-index: 1; pointer-events: none; user-select: none;
+  color: rgba(56, 189, 248, .32); animation: flotar linear infinite;
+}
+@keyframes flotar {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+.reveal {
+  opacity: 0; transform: translateY(40px);
+  transition: opacity .8s ease, transform .8s ease;
+  transition-delay: var(--delay, 0s);
+}
+.reveal.izq  { transform: translateX(-50px); }
+.reveal.der  { transform: translateX(50px); }
+.reveal.zoom { transform: scale(.85); }
+.reveal.visible { opacity: 1; transform: none; }
+
+.titulo-seccion.reveal::after { width: 0; transition: width .8s .3s ease; }
+.titulo-seccion.reveal.visible::after { width: 90px; }
+
+@media (max-width: 767px) {
+  .reveal.izq, .reveal.der { transform: translateY(40px); }
+}
+
+.btn-dorado { position: relative; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease, background-color .2s; }
+.btn-dorado:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(56, 189, 248, .45); }
+.btn-dorado::after {
+  content: ''; position: absolute; top: 0; left: -80%; width: 50%; height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, .65), transparent);
+  transform: skewX(-20deg);
+}
+.btn-dorado:hover::after { animation: brillo .7s ease; }
+@keyframes brillo { to { left: 130%; } }
+
+.btn-filtro { transition: all .25s ease; }
+.btn-filtro:hover { transform: translateY(-2px); }
+
+.caja-valor .simbolo { display: inline-block; transition: transform .4s ease; }
+.caja-valor:hover .simbolo { transform: rotate(-12deg) scale(1.3); }
+
+.card-ajedrez .card-img-top { transition: transform .6s ease; }
+.card-ajedrez:hover .card-img-top { transform: scale(1.1); }
+
+.item-card.filtrada { animation: aparecer .45s ease backwards; animation-delay: var(--delay, 0s); }
+@keyframes aparecer { from { opacity: 0; transform: scale(.8) translateY(20px); } to { opacity: 1; transform: none; } }
+
+.carousel-item.active .slide { animation: kenburns 9s ease-out both; }
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.08); } }
+.carousel-item.active .slide h2 { animation: subir .8s .3s backwards; }
+.carousel-item.active .slide p  { animation: subir .8s .6s backwards; }
+
+.accordion-item { transition: transform .25s ease, box-shadow .25s ease; }
+.accordion-item:hover { transform: translateX(6px); box-shadow: 0 4px 14px rgba(7, 25, 47, .2); }
+
+.galeria img { cursor: zoom-in; filter: grayscale(.35); transition: transform .3s ease, filter .3s ease; }
+.galeria img:hover { filter: grayscale(0); transform: scale(1.03); }
+
+#lightbox {
+  position: fixed; inset: 0; z-index: 3000; display: flex; align-items: center; justify-content: center;
+  background: rgba(7, 25, 47, .92); opacity: 0; pointer-events: none; transition: opacity .3s ease; cursor: zoom-out;
+}
+#lightbox.abierto { opacity: 1; pointer-events: auto; }
+#lightbox img {
+  max-width: 90vw; max-height: 85vh; border-radius: 12px; box-shadow: 0 10px 40px rgba(0, 0, 0, .6);
+  transform: scale(.8); transition: transform .35s ease;
+}
+#lightbox.abierto img { transform: scale(1); }
+
+#btnSubir {
+  position: fixed; right: 20px; bottom: 20px; width: 48px; height: 48px; border: 0; border-radius: 50%;
+  background: var(--celeste); color: var(--azul-oscuro); font-size: 1.6rem; line-height: 1;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .3); z-index: 1500;
+  opacity: 0; transform: translateY(20px); pointer-events: none; transition: all .3s ease;
+}
+#btnSubir.visible { opacity: 1; transform: none; pointer-events: auto; }
+#btnSubir:hover { transform: translateY(-4px); }
+
+.chispa {
+  position: fixed; z-index: 4000; pointer-events: none; font-size: 22px; color: var(--celeste);
+  text-shadow: 0 0 6px rgba(0, 0, 0, .55); animation: chispa .9s ease-out forwards;
+}
+@keyframes chispa {
+  from { opacity: 1; transform: translate(-50%, -50%) scale(.6); }
+  to   { opacity: 0; transform: translate(-50%, -130px) rotate(40deg) scale(1.4); }
+}
+
+.caja-valor, .card-ajedrez {
+  transition: transform .15s ease-out, box-shadow .3s ease, background-color .5s ease, color .5s ease;
+}
+
+.holo-card { position: relative; overflow: hidden; cursor: pointer; will-change: transform; }
+.holo-glare {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  opacity: 0; transition: opacity .2s ease;
+}
+.holo-card .btn, .holo-card button { position: relative; z-index: 2; }
+
+#toast {
+  position: fixed; bottom: 24px; right: 84px; z-index: 3500; max-width: calc(100vw - 108px);
+  display: flex; align-items: center; gap: 12px;
+  background: var(--azul-oscuro); color: #fff; border: 1px solid var(--celeste);
+  padding: 12px 20px; border-radius: 16px; font-weight: 600; font-size: .9rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
+  transform: translateY(100px); opacity: 0; pointer-events: none;
+  transition: transform .3s ease, opacity .3s ease;
+}
+#toast.mostrar { transform: none; opacity: 1; }
+.toast-punto { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--celeste); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important; scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .pieza-flota { display: none; }
+}

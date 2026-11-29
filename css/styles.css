@@ -1,0 +1,244 @@
+/* =====================================================
+   ESTILOS BASE - Gambito Maestro (Azul Oscuro + Blanco + Celeste)
+   ===================================================== */
+:root {
+  --azul-oscuro: #07192f;
+  --azul-noche: #0d2747;
+  --azul-profundo: #133863;
+  --celeste: #38bdf8;
+  --celeste-claro: #e0f4ff;
+  --celeste-suave: #f0f9ff;
+  --blanco: #ffffff;
+  --texto-oscuro: #0b1d33;
+  --texto-claro: #f4faff;
+  --beige: #e6f4fc;
+  --dorado: #38bdf8;
+  --cafe-medio: #0284c7;
+  --cafe-oscuro: #07192f;
+}
+
+[data-bs-theme="dark"] {
+  --azul-oscuro: #041020;
+  --azul-noche: #091d36;
+  --celeste-suave: #0c223d;
+  --blanco: #102642;
+  --texto-oscuro: #eaf6ff;
+  --beige: #0b203a;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: var(--celeste-suave);
+  color: var(--texto-oscuro);
+  margin: 0;
+}
+
+h1, h2, h3, .navbar-brand, .titulo-seccion {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.4px;
+}
+
+/* ---------- Menú superior azul oscuro con acentos celestes ---------- */
+.navbar-ajedrez {
+  background: linear-gradient(90deg, var(--azul-oscuro) 0%, var(--azul-profundo) 50%, var(--azul-oscuro) 100%);
+  border-bottom: 3px solid var(--celeste);
+  box-shadow: 0 8px 24px rgba(7, 25, 47, 0.35);
+}
+
+.navbar-ajedrez .navbar-brand {
+  color: var(--blanco) !important;
+  font-size: 1.38rem;
+  background: rgba(56, 189, 248, 0.14);
+  padding: 6px 16px;
+  border-radius: 12px;
+  border: 1.5px solid var(--celeste);
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.25);
+}
+
+.navbar-ajedrez .nav-link {
+  color: var(--texto-claro) !important;
+  font-weight: 600;
+  padding: 8px 14px !important;
+  border-radius: 8px;
+}
+
+.navbar-ajedrez .nav-link:hover,
+.navbar-ajedrez .nav-link.active {
+  color: var(--celeste) !important;
+  background: rgba(56, 189, 248, 0.16);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background:
+    linear-gradient(135deg, rgba(7, 25, 47, 0.94), rgba(19, 56, 99, 0.88)),
+    repeating-conic-gradient(rgba(56, 189, 248, 0.08) 0% 25%, transparent 0% 50%) 0 0 / 64px 64px;
+  color: var(--blanco);
+  padding: 60px 0;
+  display: flex;
+  align-items: center;
+}
+
+.hero .linea {
+  width: 200px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--celeste), var(--blanco), var(--celeste));
+  border: 0;
+  opacity: 1;
+}
+
+.seccion {
+  padding: 56px 0;
+}
+
+.titulo-seccion {
+  text-align: center;
+  margin-bottom: 36px;
+  color: var(--azul-oscuro);
+}
+
+[data-bs-theme="dark"] .titulo-seccion {
+  color: var(--blanco);
+}
+
+.titulo-seccion::after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 4px;
+  margin: 10px auto 0;
+  background: var(--celeste);
+  border-radius: 2px;
+}
+
+.banda-dorada {
+  background: linear-gradient(90deg, var(--azul-noche), var(--azul-profundo), var(--azul-noche));
+  color: var(--blanco);
+  border-top: 2px solid var(--celeste);
+  border-bottom: 2px solid var(--celeste);
+  padding: 28px 0;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ---------- Botones y filtros ---------- */
+.btn-dorado {
+  background: linear-gradient(180deg, var(--celeste), #0284c7);
+  color: var(--azul-oscuro);
+  font-weight: 700;
+  border: 1px solid #7dd3fc;
+}
+
+.btn-dorado:hover {
+  background: #7dd3fc;
+  color: var(--azul-oscuro);
+}
+
+.btn-filtro {
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  border: 2px solid var(--celeste);
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.btn-filtro.active,
+.btn-filtro:hover {
+  background: var(--celeste);
+  color: var(--azul-oscuro);
+}
+
+/* ---------- Cards en blanco y celeste con borde azul/celeste ---------- */
+.card-ajedrez {
+  background: linear-gradient(180deg, var(--blanco) 0%, var(--celeste-claro) 100%);
+  color: var(--texto-oscuro);
+  border: 2px solid var(--celeste);
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(7, 25, 47, 0.14);
+}
+
+[data-bs-theme="dark"] .card-ajedrez {
+  background: linear-gradient(180deg, #0d2747 0%, #07192f 100%);
+  color: var(--texto-claro);
+  border-color: var(--celeste);
+}
+
+.card-ajedrez .card-img-top {
+  height: 185px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--celeste);
+  background: var(--azul-noche);
+}
+
+.card-ajedrez .badge {
+  background: var(--azul-oscuro);
+  color: var(--celeste);
+  border: 1px solid var(--celeste);
+}
+
+.caja-valor {
+  background: linear-gradient(180deg, var(--blanco) 0%, var(--celeste-claro) 100%);
+  color: var(--texto-oscuro);
+  border: 2px solid var(--celeste);
+  border-radius: 18px;
+  padding: 24px;
+  height: 100%;
+  box-shadow: 0 8px 20px rgba(7, 25, 47, 0.12);
+}
+
+[data-bs-theme="dark"] .caja-valor {
+  background: linear-gradient(180deg, #0d2747 0%, #07192f 100%);
+  color: var(--texto-claro);
+}
+
+.caja-valor .simbolo {
+  font-size: 2.2rem;
+  color: #0284c7;
+}
+
+[data-bs-theme="dark"] .caja-valor .simbolo {
+  color: var(--celeste);
+}
+
+/* ---------- Panel donde el usuario coloca su curso ("Otros") ---------- */
+.caja-pedir-curso {
+  background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-profundo));
+  color: var(--blanco);
+  border: 2px solid var(--celeste);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 14px 32px rgba(7, 25, 47, 0.28);
+}
+
+/* ---------- Carrusel & Galería ---------- */
+.slide {
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--blanco);
+}
+
+.slide-1 { background: linear-gradient(120deg, #07192f, #0369a1); }
+.slide-2 { background: linear-gradient(120deg, #07192f, #155e75); }
+.slide-3 { background: linear-gradient(120deg, #07192f, #1e3a8a); }
+
+.galeria img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 2px solid var(--celeste);
+}
+
+footer {
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  border-top: 3px solid var(--celeste);
+  padding: 24px 0;
+}
+
+footer a {
+  color: var(--celeste);
+}
